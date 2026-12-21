@@ -14,7 +14,21 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+```
+import re
+
+l1 = []
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+
+for i in items:
+    if not re.search(r"e", i):
+        l1.append(i)
+
+print(l1)
+```
 ## Output
+<img width="270" height="62" alt="Screenshot 2026-12-21 103615" src="https://github.com/user-attachments/assets/7cf6b294-c245-4db8-a472-d79950369407" />
+
 
 ## Result
+The program has been executed successfully.
